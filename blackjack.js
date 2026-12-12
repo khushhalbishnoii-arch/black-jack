@@ -52,7 +52,6 @@ function render() {
         message = " you can still stand😊"
     }
     else if (sum === 21) {
-        amountt = amountt + 10 
         message = "WHoo! you won the match!!🎉"
          hasBlackJack = true 
     }
