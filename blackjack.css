@@ -1,0 +1,39 @@
+body {
+    background: #006d2c;
+    color: whitessmoke;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    text-shadow: 2px   black;
+    background-size: cover;
+    font-weight: bold;
+    margin-top: 40px;
+}
+h1 {
+    color: goldenrod;
+}
+#startbtn {
+    padding: 10px 20px ;
+    background-color: goldenrod;
+    border: 2px;
+    border-radius: 10px ;
+    font-size: 20px ;
+    color: black ;  
+    width: 200px;
+}
+
+#newCard {
+      padding: 10px 20px ;
+    background-color: goldenrod;
+    border: 2px ;
+    border-radius: 10px ;
+    font-size: 20px ;
+    color: black ;  
+    margin-top: 20px;
+    height: 48px;
+    width: 200px;
+
+}
